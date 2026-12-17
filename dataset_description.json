@@ -1,0 +1,24 @@
+{
+  "Name": "EEG-based Envisioned English Speech Dataset",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Version": "1.0.0",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Arman Hossain",
+    "Tanvir Ovi Hossain",
+    "Mohammed Arif Iftakher Mahmood",
+    "Md Fazlul Kader"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/17209946",
+      "DOI": "10.5281/zenodo.17209946",
+      "Version": "1"
+    }
+  ],
+  "EthicsApprovals": [
+    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+  ],
+  "DatasetDOI": "10.5281/zenodo.17209946"
+}
