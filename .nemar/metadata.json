@@ -1,0 +1,79 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Arman Hossain": {
+      "orcid": "0009-0009-7759-5763"
+    },
+    "Tanvir Ovi Hossain": {
+      "orcid": "0009-0001-8345-3843"
+    },
+    "Mohammed Arif Iftakher Mahmood": {
+      "orcid": "0000-0001-7195-5371"
+    },
+    "Md Fazlul Kader": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.17209946",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001794",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001794",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG-based Envisioned English Speech Dataset",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "98.49 MB (1662 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Raw 14-channel Emotiv EPOC+ EEG recordings sampled at 128 Hz from 31 participants performing envisioned (imagined) English speech tasks. The dataset comprises 830 recordings, about 3.97 hours in total, covering envisioned digit and character speech. It is converted to BIDS with BrainVision format files to support research on speech-imagery brain-computer interfaces.",
+  "methods_description": "EEG was recorded with a 14-channel Emotiv EPOC+ headset at 128 Hz while participants envisioned English digits (task-digit) and characters (task-char). Upstream CSV files were converted to BrainVision format in BIDS, and participant identifiers in filenames were pseudonymized to sub-01 through sub-31.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "envisioned speech"
+    },
+    {
+      "term": "imagined speech"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "Emotiv EPOC+"
+    },
+    {
+      "term": "digit and character recognition"
+    }
+  ],
+  "source_hash": "17019c9a5f0e8fcd9cb3352e7461edc4cbf20f186e493c72ab6c547d7acd56e7"
+}
