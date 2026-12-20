@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EEG-based Envisioned English Speech Dataset",
+  "description": "Raw 14-channel EEG recordings sampled at 128 Hz from 31 participants performing envisioned (imagined) English speech tasks. Participants envisioned digits (0-9) and characters (a-z), yielding 830 BrainVision recordings, converted to BIDS. The dataset supports research on EEG-based imagined speech decoding and brain-computer interfaces.",
+  "methods_description": "14-channel EEG was recorded at 128 Hz during envisioned English digit and character speech tasks. Each recording is a single envisioned trial; 20 participants completed 26 character and 10 digit trials, and 11 additional participants completed digit trials only. Ethical approval was granted by the University of Chittagong and all participants gave informed consent.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Arman Hossain": {
       "orcid": "0009-0009-7759-5763"
@@ -11,47 +16,10 @@
     "Mohammed Arif Iftakher Mahmood": {
       "orcid": "0000-0001-7195-5371"
     },
-    "Md Fazlul Kader": {}
-  },
-  "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.17209946",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001794",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001794",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
+    "Md Fazlul Kader": {
+      "orcid": "0000-0002-7139-5965"
     }
-  ],
-  "title": "EEG-based Envisioned English Speech Dataset",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "98.49 MB (1662 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".html",
-    ".json",
-    ".md",
-    ".tsv",
-    ".vhdr",
-    ".vmrk"
-  ],
-  "description": "Raw 14-channel Emotiv EPOC+ EEG recordings sampled at 128 Hz from 31 participants performing envisioned (imagined) English speech tasks. The dataset comprises 830 recordings, about 3.97 hours in total, covering envisioned digit and character speech. It is converted to BIDS with BrainVision format files to support research on speech-imagery brain-computer interfaces.",
-  "methods_description": "EEG was recorded with a 14-channel Emotiv EPOC+ headset at 128 Hz while participants envisioned English digits (task-digit) and characters (task-char). Upstream CSV files were converted to BrainVision format in BIDS, and participant identifiers in filenames were pseudonymized to sub-01 through sub-31.",
+  },
   "keywords": [
     {
       "term": "EEG"
@@ -69,11 +37,51 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "Emotiv EPOC+"
+      "term": "speech decoding"
     },
     {
-      "term": "digit and character recognition"
+      "term": "deep learning"
     }
   ],
-  "source_hash": "17019c9a5f0e8fcd9cb3352e7461edc4cbf20f186e493c72ab6c547d7acd56e7"
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.17209946",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001794",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001794",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.mlwa.2025.100752",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "98.49 MB (1662 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "91d0286fba0c22d7b5d4c143b20e15b53d832972bcd79ad3ebc8ed66da5ff1fb"
 }
