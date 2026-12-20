@@ -1,2 +1,8 @@
-1.0.0 2026-12-17
+1.0.1	2026-12-20
+  - Replace the exemption placeholder in EthicsApprovals with the University of Chittagong approval statement (Hossain et al., 2025, doi:10.1016/j.mlwa.2025.100752).
+  - Remove DatasetDOI (the upstream DOI stays in SourceDatasets); add ReferencesAndLinks.
+  - Document 31 participants (20 full-cohort, 11 digit-only) and the 830-recording inventory in README.md; add Events and File Organization sections.
+  - Regenerate LICENSE with the official NEMAR CC-BY-4.0 text.
+  - Reduce participants.json to participant_id, matching participants.tsv.
+1.0.0	2026-12-17
   - Initial BIDS conversion from 10.5281/zenodo.17209946.

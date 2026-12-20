@@ -2,7 +2,7 @@
   "Name": "EEG-based Envisioned English Speech Dataset",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "License": "CC-BY-4.0",
   "Authors": [
     "Arman Hossain",
@@ -18,7 +18,10 @@
     }
   ],
   "EthicsApprovals": [
-    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+    "The study presented in this article received ethical approval from the University of Chittagong."
   ],
-  "DatasetDOI": "10.5281/zenodo.17209946"
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.mlwa.2025.100752",
+    "https://doi.org/10.5281/zenodo.17209946"
+  ]
 }
