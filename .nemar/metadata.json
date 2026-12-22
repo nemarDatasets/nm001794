@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-based Envisioned English Speech Dataset",
-  "description": "Raw 14-channel EEG recordings sampled at 128 Hz from 31 participants performing envisioned (imagined) English speech tasks. Participants envisioned the digits 0-9 and the letters a-z, yielding 830 BrainVision recordings, converted to BIDS. The data support research on EEG-based speech decoding and brain-computer interfaces.",
-  "methods_description": "14-channel EEG was recorded at 128 Hz while participants envisioned single English digits or characters. Each recording is one trial file, and the trial identity is encoded in the BIDS task and acq entities. The full cohort of 20 participants contributed 36 trials each (26 character and 10 digit), and 11 additional digit-only contributors provided 10 digit trials each. Ethical approval was obtained from the University of Chittagong, and all participants gave informed consent.",
+  "description": "Raw 14-channel EEG recordings sampled at 128 Hz from 31 participants performing envisioned (imagined) English speech tasks. Participants envisioned digits (0-9) and characters (a-z), yielding 830 BrainVision recordings, about 3.97 hours in total. The dataset was converted to BIDS from an author-uploaded Zenodo archive and supports research on speech-imagery brain-computer interfaces and EEG decoding.",
+  "methods_description": "EEG was recorded with a 14-channel system at 128 Hz while participants envisioned single English digits or letters. Each recording is a single trial file. Twenty full-cohort participants completed 26 character and 10 digit trials, and 11 additional participants completed 10 digit trials only. The upstream recordings were converted to BrainVision format with BIDS sidecars, and participant identifiers were pseudonymized. Ethical approval was obtained from the University of Chittagong, and all participants gave informed consent.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -83,5 +83,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "c5692b8ae0c71fc3af741ab762b2103dc238ea8d526cabdd2358a7ee95aec041"
+  "source_hash": "e9e21e973ec2af825927c8b528da7b48b096a4ae41317cbaaa2a66620a8c4187"
 }
