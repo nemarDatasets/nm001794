@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-based Envisioned English Speech Dataset",
-  "description": "Raw 14-channel EEG recordings sampled at 128 Hz from 31 participants performing envisioned (imagined) English speech tasks. Participants envisioned digits (0-9) and characters (a-z), yielding 830 BrainVision recordings, converted to BIDS. The dataset supports research on EEG-based imagined speech decoding and brain-computer interfaces.",
-  "methods_description": "14-channel EEG was recorded at 128 Hz during envisioned English digit and character speech tasks. Each recording is a single envisioned trial; 20 participants completed 26 character and 10 digit trials, and 11 additional participants completed digit trials only. Ethical approval was granted by the University of Chittagong and all participants gave informed consent.",
+  "description": "Raw 14-channel EEG recordings sampled at 128 Hz from 31 participants performing envisioned (imagined) English speech tasks. Participants envisioned the digits 0-9 and the letters a-z, yielding 830 BrainVision recordings, converted to BIDS. The data support research on EEG-based speech decoding and brain-computer interfaces.",
+  "methods_description": "14-channel EEG was recorded at 128 Hz while participants envisioned single English digits or characters. Each recording is one trial file, and the trial identity is encoded in the BIDS task and acq entities. The full cohort of 20 participants contributed 36 trials each (26 character and 10 digit), and 11 additional digit-only contributors provided 10 digit trials each. Ethical approval was obtained from the University of Chittagong, and all participants gave informed consent.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,7 +40,7 @@
       "term": "speech decoding"
     },
     {
-      "term": "deep learning"
+      "term": "digits and characters"
     }
   ],
   "related_identifiers": [
@@ -83,5 +83,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "91d0286fba0c22d7b5d4c143b20e15b53d832972bcd79ad3ebc8ed66da5ff1fb"
+  "source_hash": "c5692b8ae0c71fc3af741ab762b2103dc238ea8d526cabdd2358a7ee95aec041"
 }
