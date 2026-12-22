@@ -1,3 +1,6 @@
+1.0.2	2026-12-22
+  - Reconciled derivatives/neuralreport/report.html annex pointer to the stored remote HTML object key.
+
 1.0.1	2026-12-20
   - Replace the exemption placeholder in EthicsApprovals with the University of Chittagong approval statement (Hossain et al., 2025, doi:10.1016/j.mlwa.2025.100752).
   - Remove DatasetDOI (the upstream DOI stays in SourceDatasets); add ReferencesAndLinks.

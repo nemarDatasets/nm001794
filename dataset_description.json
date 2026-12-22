@@ -2,7 +2,7 @@
   "Name": "EEG-based Envisioned English Speech Dataset",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "License": "CC-BY-4.0",
   "Authors": [
     "Arman Hossain",
