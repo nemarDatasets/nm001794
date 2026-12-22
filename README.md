@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001794-blue)](https://doi.org/10.82901/nemar.nm001794)
+
 # EEG-based Envisioned English Speech Dataset
 
 Raw 14-channel EEG recordings (128 Hz sampling rate) from 31 participants, 830 BrainVision recordings in total, collected during envisioned English digit (`task-digit`) and character (`task-char`) speech tasks and converted to BIDS.
